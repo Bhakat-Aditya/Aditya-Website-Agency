@@ -1,4 +1,4 @@
-import { useRef, useState, useEffect } from "react";
+import { useRef, useEffect } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -9,7 +9,6 @@ const pricingData = [
   {
     id: 1,
     name: "Single-Page Site",
-    price: "₹3,000",
     billing: "Basic Plan",
     desc: "Fast, elegant presence for small businesses.",
     pros: ["High Speed", "Mobile Responsive"],
@@ -20,7 +19,6 @@ const pricingData = [
   {
     id: 2,
     name: "Multi-Page",
-    price: "₹5,000",
     billing: "Standard Plan",
     desc: "Tailored structure for shops and clinics.",
     pros: ["Multiple Pages", "Service Details"],
@@ -31,7 +29,6 @@ const pricingData = [
   {
     id: 3,
     name: "Animated Site",
-    price: "₹7,000",
     billing: "Premium Plan",
     desc: "High-end visual experiences with scroll physics.",
     pros: ["Awwwards Level GSAP", "Immersive UX"],
@@ -42,7 +39,6 @@ const pricingData = [
   {
     id: 4,
     name: "Dashboard",
-    price: "₹10,000",
     billing: "Backend Plan",
     desc: "Internal backend systems and portals.",
     pros: ["Data Management", "Admin Controls"],
@@ -53,7 +49,6 @@ const pricingData = [
   {
     id: 5,
     name: "Dashboard + Simple Site",
-    price: "₹15,000",
     billing: "Full Suite",
     desc: "Full business suite with public presence.",
     pros: ["Public Site", "Backend Control"],
@@ -64,7 +59,6 @@ const pricingData = [
   {
     id: 6,
     name: "Dashboard + Animated Site",
-    price: "₹18,000",
     billing: "Elite Suite",
     desc: "Ultimate premium suite with immersive UI.",
     pros: ["Premium Animations", "Backend Dashboard"],
@@ -75,7 +69,6 @@ const pricingData = [
   {
     id: 7,
     name: "CRM System",
-    price: "₹25,000",
     billing: "Enterprise",
     desc: "Complete end-to-end business operations tool.",
     pros: ["API Integrations", "Full Automation"],
@@ -237,13 +230,6 @@ const PricingCard = ({ plan, onHover, onLeave }) => {
         <h3 className="text-3xl mt-2 font-black text-white mb-2 uppercase tracking-tighter" style={{ transform: "translateZ(30px)" }}>
           {plan.name}
         </h3>
-        {/* Price section - commented out for now (uncomment to show) */}
-        {/* <div
-          className="text-3xl font-black mb-6"
-          style={{ color: plan.color, transform: "translateZ(40px)" }}
-        >
-          {plan.price}
-        </div> */}
 
         <p className="text-sm text-zinc-400 mb-6 leading-relaxed" style={{ transform: "translateZ(10px)" }}>
           {plan.desc}
@@ -590,7 +576,7 @@ export default function Pricing() {
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
               </span>
               <span className="text-xs font-bold uppercase tracking-[0.3em] text-emerald-400">
-                Zero Recurring Fees
+                100% Code Ownership
               </span>
             </div>
 
@@ -606,7 +592,7 @@ export default function Pricing() {
                 animation: "gradient-shift 6s ease infinite",
               }}
             >
-              One-Time Payment
+              Custom Architecture
             </h2>
 
             {/* ── Decorative horizontal lines ── */}
@@ -619,9 +605,9 @@ export default function Pricing() {
             {/* ── Subtitle with shimmer sweep ── */}
             <div className="banner-sub relative overflow-hidden mb-12">
               <p className="text-lg md:text-2xl text-zinc-400 font-light max-w-2xl leading-relaxed">
-                Pay once.{" "}
-                <span className="text-white font-semibold">Own it forever.</span>{" "}
-                No monthly fees, no hidden charges, no surprises.
+                Engineered specifically for your brand.{" "}
+                <span className="text-white font-semibold">Full source code handover.</span>{" "}
+                Zero vendor lock-in, modern MERN architecture, and total control.
               </p>
               {/* Shimmer overlay */}
               <div

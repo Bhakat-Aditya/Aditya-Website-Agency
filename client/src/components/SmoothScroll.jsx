@@ -23,6 +23,7 @@ export default function SmoothScroll({ children }) {
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
     });
+    window.lenis = lenis;
 
     // 2. Sync Lenis scroll with GSAP ScrollTrigger
     lenis.on("scroll", ScrollTrigger.update);
@@ -37,6 +38,7 @@ export default function SmoothScroll({ children }) {
 
     // 5. Cleanup
     return () => {
+      window.lenis = null;
       gsap.ticker.remove((time) => {
         lenis.raf(time * 1000);
       });

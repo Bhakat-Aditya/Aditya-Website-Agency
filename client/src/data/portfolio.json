@@ -2,169 +2,127 @@
   {
     "id": 1,
     "title": "Powerplay Turf Booking",
-    "clientType": "Sports & Recreation",
-    "shortPitch": "A fast, animated booking interface to maximize daily slot reservations.",
-    "techStack": ["React", "Tailwind v4", "GSAP"],
+    "clientType": "Sports & Recreation Facility",
+    "shortPitch": "High-conversion turf booking platform engineered for sports arenas across Indian metros. Features real-time slot calendar sync, automated booking confirmations, and instant UPI checkout.",
     "imagePath": "/powerplay.webp",
     "liveLink": "https://powerplayturf.vercel.app/",
-    "accentColor": "#10b981",
-    "price": "17999",
-    "maintenance": "599/year"
+    "accentColor": "#10b981"
   },
   {
     "id": 2,
     "title": "Time For Woodfire",
-    "clientType": "Pizza Dine-In & Delivery",
-    "shortPitch": "A warm, inviting website with smooth animations to showcase the menu and ambiance.",
-    "techStack": ["MERN", "Tailwind v4"],
+    "clientType": "Artisan Pizzeria & Dine-In",
+    "shortPitch": "Sensory dining showcase capturing the rustic artistry of authentic woodfired pizzas. Built with interactive visual menus, direct online delivery routing, and effortless table reservations.",
     "imagePath": "/woodfire.webp",
     "liveLink": "https://time-for-woodfire.vercel.app/",
-    "accentColor": "#f59e0b",
-    "price": "5499",
-    "maintenance": "299/year"
+    "accentColor": "#f97316"
   },
   {
     "id": 3,
     "title": "Rainbow Cafe",
-    "clientType": "Food & Beverage",
-    "shortPitch": "A beautiful, smooth-scrolling menu and location guide.",
-    "techStack": ["React", "Tailwind", "Framer Motion"],
+    "clientType": "Specialty Cafe & Beverage Lounge",
+    "shortPitch": "Lively digital portal tailored for youth cafe culture and specialty beverage lovers. Features aesthetic swipeable visual menus, Instagram integrations, and quick location routing.",
     "imagePath": "/rainbow.webp",
     "liveLink": "https://rainbowcafe.vercel.app/",
-    "accentColor": "#ef4444",
-    "price": "3999",
-    "maintenance": "299/year"
+    "accentColor": "#ec4899"
   },
   {
     "id": 4,
     "title": "Biswajit Gym",
-    "clientType": "Fitness & Wellness",
-    "shortPitch": "A modern, energetic website to promote fitness classes and training programs.",
-    "techStack": ["React", "Tailwind", "Framer Motion"],
+    "clientType": "Fitness & Bodybuilding Studio",
+    "shortPitch": "High-energy fitness showcase built to drive local gym memberships and personal training enrollments. Features athlete transformation galleries, trainer profiles, and quick enquiry flows.",
     "imagePath": "/gym.webp",
     "liveLink": "https://biswajitgym.vercel.app/",
-    "accentColor": "#3b82f6",
-    "price": "4999",
-    "maintenance": "299/year"
+    "accentColor": "#3b82f6"
   },
   {
     "id": 5,
     "title": "Wow Wow Cafe",
-    "clientType": "Mind-Blowing Food & Beverage",
-    "shortPitch": "A vibrant, dynamic website to showcase the cafe's unique menu and atmosphere.",
-    "techStack": ["React", "Tailwind", "Framer Motion"],
+    "clientType": "Gourmet Bistro & Hangout Cafe",
+    "shortPitch": "Dynamic digital storefront spotlighting trendy fusion bites and urban cafe ambiance. Designed with buttery-smooth micro-animations, digital QR menu previews, and event bookings.",
     "imagePath": "/wowwow.webp",
     "liveLink": "https://wowwowcafe.vercel.app/",
-    "accentColor": "#8b5cf6",
-    "price": "4999",
-    "maintenance": "299/year"
+    "accentColor": "#8b5cf6"
   },
   {
     "id": 6,
     "title": "Uns Cafe",
-    "clientType": "Mind-Blowing Food & Beverage",
-    "shortPitch": "A vibrant, dynamic website to showcase the cafe's unique menu and atmosphere.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Artisanal Coffee & Literary Lounge",
+    "shortPitch": "Cozy, atmospheric digital retreat crafted for conversation, artisanal coffees, and acoustic evenings. Highlights seasonal cafe specialties, indie live music schedules, and table pre-booking.",
     "imagePath": "/unscafe.webp",
     "liveLink": "https://uns-cafe.vercel.app/",
-    "accentColor": "#5b4a8a",
-    "price": "6499",
-    "maintenance": "599/year"
+    "accentColor": "#eab308"
   },
   {
     "id": 7,
     "title": "Spoonful Cafe",
-    "clientType": "Mind-Blowing Food & Beverage",
-    "shortPitch": "A vibrant, dynamic website to showcase the cafe's unique menu and atmosphere.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Contemporary Eatery & Patisserie",
+    "shortPitch": "Appetite-inducing culinary showcase highlighting wholesome gourmet bowls, continental brunches, and desserts. Optimized for fast mobile discovery, Google Maps navigation, and menu exploration.",
     "imagePath": "/spoonful.webp",
     "liveLink": "https://spoonful-cafe.vercel.app/",
-    "accentColor": "#4c51bf",
-    "price": "4999",
-    "maintenance": "399/year"
+    "accentColor": "#14b8a6"
   },
   {
     "id": 8,
     "title": "Art Cafe",
-    "clientType": "Mind-Blowing Food & Beverage",
-    "shortPitch": "A vibrant, dynamic website to showcase the cafe's unique menu and atmosphere.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Creative Arts & Cultural Bistro",
+    "shortPitch": "Immersive digital gallery where handcrafted specialty coffee meets live art exhibitions and poetry circles. Features artist residency showcases, workshop registrations, and craft menu guides.",
     "imagePath": "/artcafe.webp",
     "liveLink": "https://art-cafe-swart.vercel.app/",
-    "accentColor": "#ef45",
-    "price": "7999",
-    "maintenance": "199/year"
+    "accentColor": "#a855f7"
   },
   {
     "id": 9,
     "title": "How Mou Khow Momo",
-    "clientType": "Tasty juicy Momo",
-    "shortPitch": "A website that represents the deliciousness of momos with vibrant colors and smooth animations.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Fast-Casual Restaurant & Cloud Kitchen",
+    "shortPitch": "Mouthwatering digital identity celebrating authentic Himalayan and Kolkata street-style momos. Packed with sizzling food animations, regional outlet locators, and instant bulk party order links.",
     "imagePath": "/how-mou-khow-momo.webp",
     "liveLink": "https://how-mou-khow-momo.vercel.app/",
-    "accentColor": "#ef4444",
-    "price": "4999",
-    "maintenance": "159/year"
+    "accentColor": "#ef4444"
   },
   {
     "id": 10,
     "title": "The Decor Art Home",
-    "clientType": "Home Decor & Art",
-    "shortPitch": "A stylish, modern website to showcase home decor products and art pieces with smooth animations.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Luxury Home Decor & Interior Art",
+    "shortPitch": "Elegant boutique portfolio exhibiting bespoke sculptures, handcrafted wall art, and luxury home accents. Features editorial lookbooks, room curation previews, and direct designer consultations.",
     "imagePath": "/thedecorarthome.webp",
     "liveLink": "https://thedecorarthome.vercel.app/",
-    "accentColor": "#ef4",
-    "price": "3999",
-    "maintenance": "159/year"
+    "accentColor": "#d97706"
   },
   {
     "id": 11,
     "title": "Medipath Laboratory",
-    "clientType": "Clinical Laboratory & Diagnostics",
-    "shortPitch": "A full stack website to showcase laboratory services and facilitate online bookings with smooth animations.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Clinical Diagnostics & Pathology Center",
+    "shortPitch": "Trust-first diagnostic healthcare portal facilitating home blood sample collection and pathology testing. Features categorized test packages, digital report access, and instant WhatsApp booking.",
     "imagePath": "/medipath.webp",
     "liveLink": "https://medipath.in/",
-    "accentColor": "#ef4",
-    "price": "3999",
-    "maintenance": "159/year"
+    "accentColor": "#06b6d4"
   },
   {
     "id": 12,
     "title": "Eccopulps",
-    "clientType": "Tissue Paper manufacturer",
-    "shortPitch": "A stylish, modern website to showcase tissue paper products with smooth animations.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Eco Paper & Pulp Manufacturing",
+    "shortPitch": "Corporate industrial presence for sustainable, biodegradable paper and pulp manufacturing in India. Structured for Pan-India wholesale distributors, corporate inquiries, and green certifications.",
     "imagePath": "/eccopulps.webp",
     "liveLink": "https://eccopupls.com",
-    "accentColor": "#ef4",
-    "price": "3999",
-    "maintenance": "159/year"
+    "accentColor": "#84cc16"
   },
   {
     "id": 13,
     "title": "Salon 88",
-    "clientType": "Beauty & Wellness",
-    "shortPitch": "A stylish, modern website to showcase salon services with smooth animations.",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "Luxury Hair Styling & Bridal Salon",
+    "shortPitch": "High-fashion salon experience capturing luxury hair makeovers, bridal treatments, and premium skincare. Integrated with bridal transformations, stylist portfolios, and frictionless appointment booking.",
     "imagePath": "/salon88.webp",
     "liveLink": "https://salon88.vercel.app/",
-    "accentColor": "#ef4",
-    "price": "3999",
-    "maintenance": "159/year"
+    "accentColor": "#f43f5e"
   },
   {
     "id": 14,
     "title": "Tropixie Animation Studio",
-    "clientType": "Animation Agenc",
-    "shortPitch": "A full stack website for a animation studio to showcase their team, work and reports",
-    "techStack": ["React", "Tailwind", "GSAP"],
+    "clientType": "3D Animation & Visual Effects Studio",
+    "shortPitch": "High-impact creative studio showcase featuring character animation reels, 3D CGI, and commercial advertising. Features video embeds, brand collaborations, and direct production briefing.",
     "imagePath": "",
     "liveLink": "https://www.tropixiee.com/",
-    "accentColor": "#ef4",
-    "price": "3999",
-    "maintenance": "159/year"
+    "accentColor": "#6366f1"
   }
 ]

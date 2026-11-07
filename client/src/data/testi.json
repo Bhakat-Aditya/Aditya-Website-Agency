@@ -55,8 +55,14 @@
   },
   {
     "id": 10,
-    "name": "SUMITRA DEV",
+    "name": "SUMITRA DEVI",
     "stars": 5,
     "review": "Got our buisness website done and believe me I got the best service possible at this price range. Recommended for every buisness owner who needs a website."
+  },
+  {
+    "id": 11,
+    "name": "SANJANA BHAKAT",
+    "stars": 5,
+    "review": "I got excellent work done by Aditya Web Agency for my bhakat financial services.👍"
   }
 ]

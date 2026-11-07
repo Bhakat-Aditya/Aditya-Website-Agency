@@ -200,8 +200,26 @@ export default function WorksTunnel() {
             </h2>
           ) : (
             // REST OF SLIDES: THE PROJECT CARDS
-            <div className="w-full flex flex-col md:flex-row gap-8 items-center bg-zinc-900 p-6 md:p-10 rounded-3xl border border-zinc-800 shadow-2xl">
-              <div className="w-full md:w-1/2 h-48 md:h-[400px]">
+            <div
+              className="group/workcard relative w-full flex flex-col md:flex-row gap-8 items-center bg-zinc-900/90 backdrop-blur-md p-6 md:p-10 rounded-3xl border border-zinc-800/80 shadow-2xl transition-all duration-500 overflow-hidden"
+            >
+              {/* Faint ambient accent glow on card hover */}
+              <div
+                className="pointer-events-none absolute inset-0 rounded-3xl opacity-0 group-hover/workcard:opacity-100 transition-opacity duration-700 ease-out"
+                style={{
+                  background: `radial-gradient(ellipse at 60% 50%, ${item.accentColor}20 0%, ${item.accentColor}08 45%, transparent 75%)`,
+                }}
+              />
+
+              {/* Faint accent border highlight on card hover */}
+              <div
+                className="pointer-events-none absolute inset-0 rounded-3xl opacity-0 group-hover/workcard:opacity-100 transition-opacity duration-500 ease-out"
+                style={{
+                  boxShadow: `inset 0 0 0 1px ${item.accentColor}45, 0 20px 60px -15px ${item.accentColor}25`,
+                }}
+              />
+
+              <div className="relative z-10 w-full md:w-1/2 h-48 md:h-[400px]">
                 <SafeImage
                   src={item.imagePath}
                   alt={item.title}
@@ -209,45 +227,42 @@ export default function WorksTunnel() {
                 />
               </div>
 
-              <div className="w-full md:w-1/2 flex flex-col justify-center text-left">
-                <p
-                  className="text-xs font-bold tracking-widest mb-2"
-                  style={{ color: item.accentColor }}
-                >
-                  {item.clientType}
-                </p>
-                <h3 className="text-3xl md:text-5xl font-black text-white mb-4 leading-none tracking-tighter">
+              <div className="relative z-10 w-full md:w-1/2 flex flex-col justify-center text-left">
+                <div className="inline-flex items-center gap-2 mb-2.5">
+                  <span
+                    className="w-2 h-2 rounded-full"
+                    style={{
+                      backgroundColor: item.accentColor,
+                      boxShadow: `0 0 10px ${item.accentColor}`,
+                    }}
+                  />
+                  <p
+                    className="font-mono text-xs font-bold tracking-[0.22em] uppercase"
+                    style={{ color: item.accentColor }}
+                  >
+                    {item.clientType}
+                  </p>
+                </div>
+
+                <h3 className="text-3xl md:text-5xl font-black text-white mb-3.5 leading-none tracking-tighter">
                   {item.title}
                 </h3>
-                <p className="text-zinc-400 text-base md:text-lg mb-6">
+
+                <p className="text-zinc-300 text-sm md:text-base leading-relaxed mb-8 max-w-xl font-normal">
                   {item.shortPitch}
                 </p>
-                {/* <p className="text-xl text-yellow-500 font-semibold">
-                  One-Time Price: ₹{item.price || "Custom"}
-                </p>
-                <p className="text-sm text-zinc-300">
-                  Yearly Maintenance: ₹{item.maintenance || "Included"}
-                </p> */}
-
-                <div className="flex mt-4 flex-wrap gap-2 mb-8">
-                  {item.techStack.map((tech, index) => (
-                    <span
-                      key={index}
-                      className="px-3 py-1 bg-zinc-950 text-zinc-300 text-xs rounded-full border border-zinc-800"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
 
                 <a
                   href={item.liveLink}
                   target="_blank"
                   rel="noreferrer"
-                  className="group flex items-center gap-2 w-fit px-6 py-3 bg-white text-black font-bold rounded-full transition-transform hover:scale-105"
+                  className="group/btn flex items-center gap-2 w-fit px-7 py-3.5 bg-white text-black font-bold rounded-full transition-all duration-300 hover:scale-105"
+                  style={{
+                    boxShadow: `0 0 20px ${item.accentColor}25`,
+                  }}
                 >
                   Explore Project
-                  <span className="group-hover:translate-x-1 transition-transform">
+                  <span className="group-hover/btn:translate-x-1.5 transition-transform duration-200">
                     →
                   </span>
                 </a>
