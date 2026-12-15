@@ -16,29 +16,57 @@ import WhatIBuild from "../components/WhatIBuild";
 import WorksTunnel from "../components/WorksTunnel";
 import FloatingNav from "../components/FloatingNav";
 import { Terms, Privacy, Refund } from "../components/Policies";
+import WorksPage from "./WorksPage";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+const getActivePage = () => {
+  if (typeof window === "undefined") return null;
+  const urlParams = new URLSearchParams(window.location.search);
+  const queryPage = urlParams.get("page");
+  if (queryPage) return queryPage;
+  const path = window.location.pathname.replace(/\/+$/, "").toLowerCase();
+  if (path === "/works" || path === "/portfolio") return "works";
+  if (path === "/terms") return "terms";
+  if (path === "/privacy") return "privacy";
+  if (path === "/refund") return "refund";
+  return null;
+};
 
 export default function Home() {
-  const [pageParam, setPageParam] = useState(() => {
-    if (typeof window !== "undefined") {
-      const urlParams = new URLSearchParams(window.location.search);
-      return urlParams.get("page");
-    }
-    return null;
-  });
+  const [pageParam, setPageParam] = useState(getActivePage);
 
   useEffect(() => {
     const handlePopState = () => {
-      const urlParams = new URLSearchParams(window.location.search);
-      setPageParam(urlParams.get("page"));
+      setPageParam(getActivePage());
+      if (window.lenis) {
+        window.lenis.scrollTo(0, { immediate: true });
+        requestAnimationFrame(() => {
+          window.lenis?.resize();
+          ScrollTrigger.refresh();
+        });
+      } else {
+        window.scrollTo(0, 0);
+        requestAnimationFrame(() => {
+          ScrollTrigger.refresh();
+        });
+      }
     };
     window.addEventListener("popstate", handlePopState);
     return () => window.removeEventListener("popstate", handlePopState);
   }, []);
 
+  const handleNavigateHome = () => {
+    window.history.pushState({}, "", "/");
+    window.dispatchEvent(new PopStateEvent("popstate"));
+  };
+
   // Intercept render if a specialized gateway path matches
   if (pageParam === "terms") return <Terms />;
   if (pageParam === "privacy") return <Privacy />;
   if (pageParam === "refund") return <Refund />;
+  if (pageParam === "works" || pageParam === "portfolio") {
+    return <WorksPage onNavigateHome={handleNavigateHome} />;
+  }
 
   return (
     <main className="bg-zinc-950 min-h-screen text-white">

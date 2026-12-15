@@ -49,12 +49,21 @@ export default function WorksTunnel() {
   const containerRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
+  // Filter only high-end featured projects for the main tunnel animation
+  const featuredProjects = projectsData.filter((project) => project.featured);
+
   // The Slides Array
   const tunnelItems = [
     { id: "intro1", isIntro: true, title: "HERE ARE MY WORKS" },
     { id: "intro2", isBonglishPitch: true, title: "The Capability Pitch" },
-    ...projectsData,
+    ...featuredProjects,
   ];
+
+  const handleOpenPortfolio = (e) => {
+    e.preventDefault();
+    window.history.pushState({}, "", "/?page=works");
+    window.dispatchEvent(new PopStateEvent("popstate"));
+  };
 
   useGSAP(
     () => {
@@ -137,6 +146,27 @@ export default function WorksTunnel() {
       ref={containerRef}
       className="relative h-screen w-full bg-zinc-950 overflow-hidden flex items-center justify-center"
     >
+      {/* REDIRECT BUTTON TO FULL PORTFOLIO DETAILS PAGE */}
+      <a
+        href="/?page=works"
+        onClick={handleOpenPortfolio}
+        className="cursor-hover group absolute bottom-6 left-5 md:bottom-8 md:left-10 z-50 inline-flex items-center gap-3 px-4 py-2.5 sm:px-5 sm:py-3 rounded-full bg-zinc-950/85 hover:bg-amber-400 backdrop-blur-xl border border-amber-400/40 hover:border-amber-400 text-white hover:text-black shadow-[0_10px_30px_rgba(0,0,0,0.75),0_0_20px_rgba(245,158,11,0.2)] transition-all duration-300 hover:scale-105"
+      >
+        <span className="relative flex h-2 w-2">
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 group-hover:bg-black opacity-75" />
+          <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-400 group-hover:bg-black" />
+        </span>
+        <span className="font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider">
+          All Works in Detail
+        </span>
+        <span className="font-mono text-[10px] px-2 py-0.5 rounded-full bg-white/10 group-hover:bg-black/15 text-amber-300 group-hover:text-black transition-colors">
+          {projectsData.length}
+        </span>
+        <span className="group-hover:translate-x-1 transition-transform duration-200 font-bold">
+          →
+        </span>
+      </a>
+
       {/* THE SIDE SCALE TRACKER (Only handles the dots and progress line) */}
       <div
         className="

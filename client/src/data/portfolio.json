@@ -3,7 +3,19 @@
     "id": 1,
     "title": "Powerplay Turf Booking",
     "clientType": "Sports & Recreation Facility",
-    "shortPitch": "High-conversion turf booking platform engineered for sports arenas across Indian metros. Features real-time slot calendar sync, automated booking confirmations, and instant UPI checkout.",
+    "category": "Booking & SaaS",
+    "featured": true,
+    "shortPitch": "High-conversion turf booking platform built for a dedicated single-branch sports arena. Features real-time slot calendar sync, automated booking confirmations, and instant UPI checkout.",
+    "workDone": [
+      "Engineered a real-time hourly turf slot reservation & availability engine for the branch",
+      "Integrated instant UPI/gateway checkout with automated booking confirmations",
+      "Built an admin operations panel to manage daily branch bookings and peak-hour pricing",
+      "Crafted fast-loading GSAP micro-interactions optimized for mobile players"
+    ],
+    "frameworks": ["React", "Tailwind CSS v4", "GSAP", "Node.js", "MongoDB"],
+    "deliveryTime": "2 Weeks",
+    "budgetRange": "₹25,000 – ₹30,000",
+    "clientResponse": "\"The website looks clean, modern, and works perfectly on all devices. It has already started making a great impression on our customers and streamlined our slot bookings.\"",
     "imagePath": "/powerplay.webp",
     "liveLink": "https://powerplayturf.vercel.app/",
     "accentColor": "#10b981"
@@ -12,7 +24,19 @@
     "id": 2,
     "title": "Time For Woodfire",
     "clientType": "Artisan Pizzeria & Dine-In",
-    "shortPitch": "Sensory dining showcase capturing the rustic artistry of authentic woodfired pizzas. Built with interactive visual menus, direct online delivery routing, and effortless table reservations.",
+    "category": "Food & Hospitality",
+    "featured": true,
+    "shortPitch": "Warm frontend dining showcase capturing the rustic artistry of authentic woodfired pizzas. Highlights rich food photography, an interactive visual menu, and dine-in ambiance.",
+    "workDone": [
+      "Designed a warm, editorial frontend brand experience with custom food photography framing",
+      "Built a clean categorized visual menu showcasing pizzas, sides, and chef specials",
+      "Highlighted pizzeria ambiance, story, and walk-in location details",
+      "Optimized Core Web Vitals for instant 4G mobile loading in local searches"
+    ],
+    "frameworks": ["React", "Tailwind CSS v4", "GSAP"],
+    "deliveryTime": "7 Days",
+    "budgetRange": "₹5,000 – ₹8,000",
+    "clientResponse": "\"Customers frequently mention how mouthwatering the menu and photos look before they even step inside our pizzeria.\"",
     "imagePath": "/woodfire.webp",
     "liveLink": "https://time-for-woodfire.vercel.app/",
     "accentColor": "#f97316"
@@ -21,7 +45,18 @@
     "id": 3,
     "title": "Rainbow Cafe",
     "clientType": "Specialty Cafe & Beverage Lounge",
-    "shortPitch": "Lively digital portal tailored for youth cafe culture and specialty beverage lovers. Features aesthetic swipeable visual menus, Instagram integrations, and quick location routing.",
+    "category": "Food & Hospitality",
+    "featured": false,
+    "shortPitch": "Lively frontend showcase tailored for youth cafe culture and specialty beverage lovers. Features crisp visual menus, cafe interior photography, and store location details.",
+    "workDone": [
+      "Created a colorful, youth-focused frontend UI with smooth scroll-triggered reveals",
+      "Built a mobile-first visual menu with signature beverage & snack photography",
+      "Added cafe photo gallery, opening hours, and location map guidance"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "Framer Motion"],
+    "deliveryTime": "5 Days",
+    "budgetRange": "₹3,500 – ₹6,000",
+    "clientResponse": "\"Super vibrant and matches our cafe vibe perfectly. Guests love browsing the menu and photos on their phones before visiting.\"",
     "imagePath": "/rainbow.webp",
     "liveLink": "https://rainbowcafe.vercel.app/",
     "accentColor": "#ec4899"
@@ -30,7 +65,19 @@
     "id": 4,
     "title": "Biswajit Gym",
     "clientType": "Fitness & Bodybuilding Studio",
-    "shortPitch": "High-energy fitness showcase built to drive local gym memberships and personal training enrollments. Features athlete transformation galleries, trainer profiles, and quick enquiry flows.",
+    "category": "Healthcare & Fitness",
+    "featured": false,
+    "shortPitch": "Full-featured fitness platform combining an energetic gym showcase with a member tracking management system. Tracks memberships, attendance, workout logs, and renewal reminders.",
+    "workDone": [
+      "Built a full-stack member tracking & gym management system with admin controls",
+      "Implemented membership expiry tracking, attendance logs, and workout progress tracking",
+      "Designed a high-contrast public showcase for training zones, transformations, and trainers",
+      "Optimized mobile dashboard access for both gym staff and active members"
+    ],
+    "frameworks": ["React", "Node.js", "MongoDB", "Tailwind CSS", "Framer Motion"],
+    "deliveryTime": "2 Weeks",
+    "budgetRange": "₹15,000 – ₹20,000",
+    "clientResponse": "\"Gives our gym a truly professional identity and replaced our manual registers with smooth digital member tracking.\"",
     "imagePath": "/gym.webp",
     "liveLink": "https://biswajitgym.vercel.app/",
     "accentColor": "#3b82f6"
@@ -39,7 +86,18 @@
     "id": 5,
     "title": "Wow Wow Cafe",
     "clientType": "Gourmet Bistro & Hangout Cafe",
-    "shortPitch": "Dynamic digital storefront spotlighting trendy fusion bites and urban cafe ambiance. Designed with buttery-smooth micro-animations, digital QR menu previews, and event bookings.",
+    "category": "Food & Hospitality",
+    "featured": false,
+    "shortPitch": "Dynamic frontend storefront spotlighting trendy fusion bites and urban cafe ambiance. Features buttery-smooth animations, curated menu sections, and high-resolution cafe photography.",
+    "workDone": [
+      "Crafted a pure frontend showcase with fluid page transitions and hover micro-interactions",
+      "Presented full food & beverage menu categories with appetizing item visuals",
+      "Showcased interior hangout spaces, gallery photos, and store timings"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "Framer Motion"],
+    "deliveryTime": "6 Days",
+    "budgetRange": "₹4,000 – ₹6,500",
+    "clientResponse": "\"Smooth animations and zero clutter. The menu and photos elevated how walk-in guests perceive our bistro compared to nearby cafes.\"",
     "imagePath": "/wowwow.webp",
     "liveLink": "https://wowwowcafe.vercel.app/",
     "accentColor": "#8b5cf6"
@@ -48,7 +106,18 @@
     "id": 6,
     "title": "Uns Cafe",
     "clientType": "Artisanal Coffee & Literary Lounge",
-    "shortPitch": "Cozy, atmospheric digital retreat crafted for conversation, artisanal coffees, and acoustic evenings. Highlights seasonal cafe specialties, indie live music schedules, and table pre-booking.",
+    "category": "Food & Hospitality",
+    "featured": false,
+    "shortPitch": "Cozy, atmospheric frontend website crafted for coffee lovers and quiet conversations. Highlights curated brews, visual menu boards, and warm cafe gallery photography.",
+    "workDone": [
+      "Built an atmospheric dark-gold frontend aesthetic echoing acoustic cafe evenings",
+      "Implemented GSAP parallax storytelling for signature brews and cafe photography",
+      "Designed a clean, distraction-free menu display and store address section"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "GSAP"],
+    "deliveryTime": "7 Days",
+    "budgetRange": "₹5,000 – ₹8,000",
+    "clientResponse": "\"Captured the exact soulful mood of Uns Cafe. Visitors immediately connect with our ambiance and coffee menu.\"",
     "imagePath": "/unscafe.webp",
     "liveLink": "https://uns-cafe.vercel.app/",
     "accentColor": "#eab308"
@@ -57,7 +126,18 @@
     "id": 7,
     "title": "Spoonful Cafe",
     "clientType": "Contemporary Eatery & Patisserie",
-    "shortPitch": "Appetite-inducing culinary showcase highlighting wholesome gourmet bowls, continental brunches, and desserts. Optimized for fast mobile discovery, Google Maps navigation, and menu exploration.",
+    "category": "Food & Hospitality",
+    "featured": false,
+    "shortPitch": "Appetite-inducing frontend culinary showcase highlighting gourmet bowls, brunches, and desserts. Built purely for visual menu exploration, food photography, and effortless discovery.",
+    "workDone": [
+      "Developed a clean, editorial frontend food showcase with GSAP scroll reveals",
+      "Organized continental brunch, gourmet bowl, and dessert menus with rich photos",
+      "Tuned local SEO metadata and store location details for city foodies"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "GSAP"],
+    "deliveryTime": "6 Days",
+    "budgetRange": "₹4,500 – ₹7,000",
+    "clientResponse": "\"Clean, fast, and effortless to browse. Guests love exploring our brunch menu and food photography online.\"",
     "imagePath": "/spoonful.webp",
     "liveLink": "https://spoonful-cafe.vercel.app/",
     "accentColor": "#14b8a6"
@@ -66,7 +146,18 @@
     "id": 8,
     "title": "Art Cafe",
     "clientType": "Creative Arts & Cultural Bistro",
-    "shortPitch": "Immersive digital gallery where handcrafted specialty coffee meets live art exhibitions and poetry circles. Features artist residency showcases, workshop registrations, and craft menu guides.",
+    "category": "Creative & Luxury",
+    "featured": false,
+    "shortPitch": "Immersive frontend digital gallery blending specialty coffee with expressive artwork and cultural vibes. Showcases curated gallery photography, craft menus, and cafe story.",
+    "workDone": [
+      "Designed an asymmetric gallery-inspired frontend layout blending art & culinary aesthetics",
+      "Built custom GSAP reveal timelines for curated artwork photos and cafe menu items",
+      "Highlighted artistic interiors, menu highlights, and visitor hours"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "GSAP"],
+    "deliveryTime": "8 Days",
+    "budgetRange": "₹6,000 – ₹9,000",
+    "clientResponse": "\"Feels like walking into an online art gallery. Visitors constantly compliment the visual character, photos, and fluidity of the site.\"",
     "imagePath": "/artcafe.webp",
     "liveLink": "https://art-cafe-swart.vercel.app/",
     "accentColor": "#a855f7"
@@ -75,7 +166,18 @@
     "id": 9,
     "title": "How Mou Khow Momo",
     "clientType": "Fast-Casual Restaurant & Cloud Kitchen",
-    "shortPitch": "Mouthwatering digital identity celebrating authentic Himalayan and Kolkata street-style momos. Packed with sizzling food animations, regional outlet locators, and instant bulk party order links.",
+    "category": "Food & Hospitality",
+    "featured": false,
+    "shortPitch": "Mouthwatering frontend identity celebrating authentic Himalayan and Kolkata street-style momos. Packed with vibrant food photography, full dish menus, and snappy visual animations.",
+    "workDone": [
+      "Engineered a bold, appetizing frontend storefront with snappy GSAP motion graphics",
+      "Showcased momo varieties, combo menus, and high-res dish photography",
+      "Highlighted outlet address, timings, and brand story cleanly on mobile"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "GSAP"],
+    "deliveryTime": "5 Days",
+    "budgetRange": "₹4,000 – ₹6,500",
+    "clientResponse": "\"Our brand looks ten times bigger and more memorable now. Customers love checking out all our momo varieties and photos.\"",
     "imagePath": "/how-mou-khow-momo.webp",
     "liveLink": "https://how-mou-khow-momo.vercel.app/",
     "accentColor": "#ef4444"
@@ -84,7 +186,18 @@
     "id": 10,
     "title": "The Decor Art Home",
     "clientType": "Luxury Home Decor & Interior Art",
+    "category": "Creative & Luxury",
+    "featured": true,
     "shortPitch": "Elegant boutique portfolio exhibiting bespoke sculptures, handcrafted wall art, and luxury home accents. Features editorial lookbooks, room curation previews, and direct designer consultations.",
+    "workDone": [
+      "Designed an editorial luxury lookbook highlighting handcrafted decor & sculptures",
+      "Implemented silky GSAP image mask reveals and category-wise product curations",
+      "Integrated direct custom-order and interior consultation WhatsApp pipelines"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "GSAP", "Lenis"],
+    "deliveryTime": "8 Days",
+    "budgetRange": "₹6,000 – ₹10,000",
+    "clientResponse": "\"Very patiently and efficiently created our website. The service provided was exceptional, and the team delivered excellent quality from start to finish.\"",
     "imagePath": "/thedecorarthome.webp",
     "liveLink": "https://thedecorarthome.vercel.app/",
     "accentColor": "#d97706"
@@ -93,7 +206,19 @@
     "id": 11,
     "title": "Medipath Laboratory",
     "clientType": "Clinical Diagnostics & Pathology Center",
-    "shortPitch": "Trust-first diagnostic healthcare portal facilitating home blood sample collection and pathology testing. Features categorized test packages, digital report access, and instant WhatsApp booking.",
+    "category": "Healthcare & Fitness",
+    "featured": true,
+    "shortPitch": "Full-stack clinical diagnostics portal featuring online test booking, digital report downloads, doctor consultations, home sample collection, and integrated online payments.",
+    "workDone": [
+      "Engineered end-to-end diagnostic test booking & home blood sample collection scheduling",
+      "Built secure digital lab report download portal and online doctor consultation workflows",
+      "Integrated online payment gateway for seamless prepaid test & package checkouts",
+      "Architected high-trust healthcare UI on medipath.in with local SEO optimization"
+    ],
+    "frameworks": ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "GSAP"],
+    "deliveryTime": "3 Weeks",
+    "budgetRange": "₹25,000 – ₹30,000",
+    "clientResponse": "\"Patients effortlessly book tests, schedule home collections, consult doctors, pay online, and download reports directly—transforming our lab operations.\"",
     "imagePath": "/medipath.webp",
     "liveLink": "https://medipath.in/",
     "accentColor": "#06b6d4"
@@ -102,7 +227,18 @@
     "id": 12,
     "title": "Eccopulps",
     "clientType": "Eco Paper & Pulp Manufacturing",
+    "category": "Corporate & B2B",
+    "featured": true,
     "shortPitch": "Corporate industrial presence for sustainable, biodegradable paper and pulp manufacturing in India. Structured for Pan-India wholesale distributors, corporate inquiries, and green certifications.",
+    "workDone": [
+      "Built a clean, corporate B2B manufacturing showcase for Pan-India buyers",
+      "Detailed product specifications, eco-sustainability metrics, and bulk supply specs",
+      "Engineered structured wholesale distributor & B2B quotation enquiry forms"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "GSAP", "Vite"],
+    "deliveryTime": "10 Days",
+    "budgetRange": "₹8,000 – ₹14,000",
+    "clientResponse": "\"Delivered a sharp, globally presentable corporate site that gives wholesale distributors immediate confidence in our manufacturing scale.\"",
     "imagePath": "/eccopulps.webp",
     "liveLink": "https://eccopupls.com",
     "accentColor": "#84cc16"
@@ -111,7 +247,18 @@
     "id": 13,
     "title": "Salon 88",
     "clientType": "Luxury Hair Styling & Bridal Salon",
+    "category": "Creative & Luxury",
+    "featured": true,
     "shortPitch": "High-fashion salon experience capturing luxury hair makeovers, bridal treatments, and premium skincare. Integrated with bridal transformations, stylist portfolios, and frictionless appointment booking.",
+    "workDone": [
+      "Crafted a sleek luxury editorial aesthetic tailored for bridal & hair styling clients",
+      "Showcased service tiers, bridal makeover highlights, and portfolio transformation cards",
+      "Added direct appointment scheduling and instant salon consultation triggers"
+    ],
+    "frameworks": ["React", "Tailwind CSS", "GSAP"],
+    "deliveryTime": "8 Days",
+    "budgetRange": "₹6,000 – ₹9,500",
+    "clientResponse": "\"Bridal clients love browsing our transformations on the site before booking consultations. Looks just like a top metro luxury salon.\"",
     "imagePath": "/salon88.webp",
     "liveLink": "https://salon88.vercel.app/",
     "accentColor": "#f43f5e"
@@ -120,7 +267,18 @@
     "id": 14,
     "title": "Tropixie Animation Studio",
     "clientType": "3D Animation & Visual Effects Studio",
+    "category": "Creative & Luxury",
+    "featured": false,
     "shortPitch": "High-impact creative studio showcase featuring character animation reels, 3D CGI, and commercial advertising. Features video embeds, brand collaborations, and direct production briefing.",
+    "workDone": [
+      "Built a full-stack agency showcase displaying animation showreels, team, and client reports",
+      "Integrated high-bitrate video reel previews with lazy loading for smooth scrolling",
+      "Added studio pipeline breakdown and direct commercial production enquiry forms"
+    ],
+    "frameworks": ["React", "Node.js", "Tailwind CSS", "GSAP"],
+    "deliveryTime": "2 Weeks",
+    "budgetRange": "₹12,000 – ₹18,000",
+    "clientResponse": "\"Gave our animation studio a proper digital home to pitch commercial clients and display our 3D reels & production reports cleanly.\"",
     "imagePath": "",
     "liveLink": "https://www.tropixiee.com/",
     "accentColor": "#6366f1"
